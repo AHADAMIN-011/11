@@ -228,6 +228,7 @@ footer{position:relative;width:100%;margin-top:110px;padding:0 48px;display:flex
 body{position:relative}#penlayer{position:absolute;inset:0;overflow:hidden;overflow:clip;pointer-events:none;z-index:30}
 .traits h3{line-height:1.15}
 @media(max-width:820px){.tg:nth-child(7){display:block}}
+#contact footer{justify-content:center;text-align:center}.q{max-width:640px;margin:0 auto;font-family:"IS";font-style:italic;font-size:clamp(22px,2.4vw,30px);line-height:1.35;color:var(--ink)}.q cite{display:block;margin-top:14px;font-family:"CB";font-style:normal;font-size:20px}
 </style>
 </head>
 <body>
@@ -296,7 +297,7 @@ body{position:relative}#penlayer{position:absolute;inset:0;overflow:hidden;overf
     <path d="M60 6c9 0 13 6 21 8s14 2 18 10 0 13 3 21 9 12 7 21-9 11-12 18-1 15-9 19-13-1-21 2-12 9-21 8-12-8-20-10-15 0-19-8 1-14-2-22-10-11-8-20 9-11 12-18 0-15 8-19 14 1 22-2 13-8 23-8z" fill="url(#wax)"/>
     <circle cx="60" cy="61" r="34" fill="none" stroke="#7A1018" stroke-width="3" opacity=".7"/><circle cx="60" cy="61" r="34" fill="none" stroke="#E46A6E" stroke-width="1" opacity=".5" transform="translate(-1 -1)"/>
     <text x="60" y="77" text-anchor="middle" font-family="IS" font-style="italic" font-size="46" fill="#5E0A10" opacity=".85">a</text><text x="59" y="76" text-anchor="middle" font-family="IS" font-style="italic" font-size="46" fill="#E8848A" opacity=".35">a</text></svg>
-  <footer><span>A portfolio template by @ux_by_ayush · free to use</span><span>Hand-written with a fountain pen that lives in your browser.</span></footer>
+  <footer><blockquote class="q">“A man who can leave his desires for the sake of something he must become is a man no one can own.”<cite>— Ahad Amin</cite></blockquote></footer>
 </section>
 </main>
 
@@ -412,7 +413,7 @@ const ink=$('#ink'),trail=$('#trail');let TL=0,samples=[],trailReady=false,ancho
 const rect=el=>{const r=el.getBoundingClientRect();return{x:r.left+scrollX,y:r.top+scrollY,w:r.width,h:r.height}};
 let loopPath=null;
 function buildTrail(){
-  const W=document.documentElement.clientWidth,H=document.documentElement.scrollHeight;
+  ink.setAttribute('height',0);const W=document.documentElement.clientWidth,H=document.documentElement.scrollHeight;
   ink.setAttribute('width',W);ink.setAttribute('height',H);ink.style.width=W+'px';ink.style.height=H+'px';
   const fe=wFlo.getPointAtLength(FL),se=toScreen(fe.x,fe.y),start=[se[0]+scrollX,se[1]+scrollY];
   const ab=rect($('#about h2')),jr=rect($('#journey h2')),lg=rect($('#ledger')),tg=rect($('#tags')),dk=rect($('#desk h2')),pr=rect($('#process h2')),st=$$('.step .num').map(rect),wk=rect($('#work h2')),cards=[rect($('#rail'))],ct=rect($('#contact h2')),sy=rect($('#say'));
